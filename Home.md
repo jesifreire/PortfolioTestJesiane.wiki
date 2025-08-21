@@ -152,17 +152,6 @@ Este documento descreve os requisitos da aplicação, organizados em épicos, hi
 
 > **Cobertura atual de testes:** a persistência é usada para login após cadastro no mesmo fluxo, mas não é testado **após refresh**.
 
----
-
-### User Story 4.2 — Página Única
-**Como** usuário,  
-**quero** que toda a aplicação rode em uma única página,  
-**para** ter uma navegação rápida e fluida.  
-
-**Critérios de Aceite:**
-- Rodar em uma única página HTML.  
-- Utilizar apenas HTML, CSS e JavaScript.  
-- Não depender de banco de dados externo.  
 
 ---
 
@@ -234,8 +223,7 @@ Este documento descreve os requisitos da aplicação, organizados em épicos, hi
 
 ## 🧭 Notas de Alinhamento (funcionalidade vs. testes)
 
-- O **vínculo com categoria e dificuldade** acontece **no registro (US 3.1)**, não no cadastro/gerenciamento de exercícios (**US 2.2**).  
-- **Persistência (US 4.1)** ainda **não** está validada com **refresh**; considere adicionar um caso de teste que faça `cy.reload()` e revalide a tela.  
+- O **vínculo com categoria e dificuldade** acontece **no registro (US 3.1)**, não no cadastro/gerenciamento de exercícios (**US 2.2**).    
 - **Cálculo de progresso (US 3.3)** e **Gráfico semanal (US 3.4)** não possuem asserções atualmente.
 
 ---
