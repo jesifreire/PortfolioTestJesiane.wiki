@@ -54,11 +54,6 @@
 - Dados disponíveis mesmo após refresh  
 - Não exigir backend neste momento  
 
-## US 4.2 — Página Única
-- Estrutura em **SPA (Single Page Application)**  
-- Navegação interna sem recarregar página  
-- Layout responsivo  
-
 ---
 
 🔙 [Voltar ao Índice](./Home.md)
