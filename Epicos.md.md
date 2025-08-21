@@ -14,4 +14,4 @@ Definir arquitetura, persistência temporária e tela única.
 
 ---
 
-🔙 [Voltar ao Índice](./Home.md)
+
