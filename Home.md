@@ -14,6 +14,9 @@ Este documento descreve os requisitos da aplicação, organizados em épicos, hi
 ## ✅ Critérios de Aceite (todos)
 - [Critérios de Aceite por User Story](./Criterios-de-Aceite.md)
 
+## ⚙️ Requisitos Não Funcionais
+- [Lista de RNFs](./Requisitos-Nao-Funcionais.md)
+
 ## 📊 Rastreabilidade
 - [Tabela de Rastreabilidade (Requisitos → User Stories → Critérios)](./Tabela-Rastreabilidade.md)
 - [Rastreabilidade com Testes Automatizados (Cypress e k6)](./Rastreabilidade-Testes.md)
