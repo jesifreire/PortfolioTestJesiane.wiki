@@ -25,15 +25,12 @@ Este documento descreve os requisitos da aplicação, organizados em épicos, hi
 - [Rastreabilidade com Testes Automatizados (Cypress e k6)](./Rastreabilidade-Testes.md)
 
 ---
----
-
----
-
 <p align="center">
-  <img src="https://github.com/jesifreire.png?size=200" 
-       width="200" 
-       style="border-radius:50%;" 
-       alt="Avatar de Jesiane Freire" />
+  <img
+    src="https://images.weserv.nl/?url=github.com/jesifreire.png&h=200&w=200&fit=cover&mask=circle"
+    width="180"
+    alt="Avatar de Jesiane Freire"
+  />
 </p>
 
 <h3 align="center">🏋️Fitt Teste</h3>
