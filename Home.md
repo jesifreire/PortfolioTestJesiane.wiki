@@ -25,3 +25,23 @@ Este documento descreve os requisitos da aplicação, organizados em épicos, hi
 - [Rastreabilidade com Testes Automatizados (Cypress e k6)](./Rastreabilidade-Testes.md)
 
 ---
+---
+
+---
+
+<p align="center">
+  <img src="https://github.com/jesifreire.png?size=200" 
+       width="200" 
+       style="border-radius:50%;" 
+       alt="Avatar de Jesiane Freire" />
+</p>
+
+<h3 align="center">🏋️Fitt Teste</h3>
+
+<p align="center">
+  Criado por <b>Jesiane Freire</b><br>
+  Projeto de portfólio desenvolvido durante a Mentoria 2.0 de Júlio de Lima.
+</p>
+
+---
+
