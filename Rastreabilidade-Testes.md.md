@@ -1,18 +1,19 @@
-# 🧪 Rastreabilidade de Testes
+# 🧪 Rastreabilidade com Testes Automatizados (Cypress e k6)
 
-| User Story | Tipo de Teste | Status |
-|------------|---------------|--------|
-| US 1.1     | Cadastro válido e inválido | ✅ Passando |
-| US 1.2     | Login válido e inválido | ✅ Passando |
-| US 2.1     | CRUD de categorias | ⚠️ Em desenvolvimento |
-| US 2.2     | CRUD de exercícios | ⚠️ Em desenvolvimento |
-| US 2.3     | Seleção de exercício | ❌ Não implementado |
-| US 3.1     | Registro de exercício | ⚠️ Em desenvolvimento |
-| US 3.2     | Visualização de exercícios | ❌ Não implementado |
-| US 3.3     | Cálculo de progresso | ❌ Não implementado |
-| US 3.4     | Gráfico semanal | ❌ Não implementado |
-| US 4.1     | Persistência localStorage | ⚠️ Em validação |
+**Legenda:** ✅ Coberto | ❌ Não coberto | ◐ Cobertura parcial | N/A Não aplicável
+
+| User Story | Cypress | k6 | Observações de Cobertura |
+|------------|:------:|:--:|---------------------------|
+| **US 1.1 — Cadastro de Usuário** | ✅ | ✅ | `registerAndLogin()` + **POST /user** (200) |
+| **US 1.2 — Login de Usuário** | ✅ | ✅ | Re-login após logout + **POST /login** (200) |
+| **US 2.1 — Cadastro de Categorias** | ❌ | ❌ | Cypress seleciona **Cardio** já existente; não há criação em teste |
+| **US 2.2 — Gerenciar Exercícios (Add/Edit/Del)** | ✅ | ✅ | Adicionar/Editar (prompt)/Excluir (confirm) + **POST /exercises** (200) |
+| **US 2.3 — Seleção de Exercício da Lista** | ✅ | N/A | Seleção em `#exercise-select` |
+| **US 3.1 — Registro de Exercício** | ✅ | ✅ | Categoria, dificuldade, dia, duração + **POST /records** (200) |
+| **US 3.2 — Exercícios Recentes** | ✅ | N/A | Verifica `#recent-list` contém exercício registrado |
+| **US 3.3 — Cálculo de Progresso** | ❌ | ❌ | Não há asserções de totais/minutos |
+| **US 3.4 — Gráfico Semanal** | ❌ | ❌ | Não há asserções do gráfico/atualização |
+| **US 4.1 — Persistência Temporária** | ◐ | ❌ | Usa dados após cadastro no mesmo fluxo; **não testa refresh** |
+| **US 4.2 — Página Única** | ◐ | ❌ | Fluxos em `index.html` (cobertura indireta) |
 
 ---
-
-🔙 [Voltar ao Índice](./Home.md)
