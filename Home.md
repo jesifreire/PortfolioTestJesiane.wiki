@@ -20,6 +20,11 @@ Este documento descreve os requisitos da aplicação, organizados em épicos, hi
 ## ⚙️ Requisitos Não Funcionais
 - [Lista de RNFs](./Requisitos-Nao-Funcionais.md)
 
+## 📑 Documentos de Teste
+
+- 📄 [Plano de Teste (PDF)](./docs/plano-de-teste.pdf)
+- 📄 [Estratégia de Teste (PDF)](./docs/estrategia-de-teste.pdf)
+
 ## 📊 Rastreabilidade
 - [Tabela de Rastreabilidade (Requisitos → User Stories → Critérios)](./Tabela-Rastreabilidade.md)
 - [Rastreabilidade com Testes Automatizados (Cypress e k6)](./Rastreabilidade-Testes.md)
